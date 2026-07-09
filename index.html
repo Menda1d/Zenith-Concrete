@@ -1,0 +1,763 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith Concrete & Paving Stones Ltd — Premium Precast & Pavers</title>
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-100%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 35s linear infinite;
+        }
+        @keyframes fade-in {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fade-in 260ms ease-out forwards;
+        }
+        @keyframes slide-up {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-slide-up {
+            animation: slide-up 260ms ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-neutral-50 text-neutral-800 font-sans antialiased">
+
+    <!-- Top Navigation Bar -->
+    <nav class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-neutral-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo Layout -->
+            <a href="#" class="flex items-center gap-3">
+                <div class="bg-blue-600 text-white font-black px-3 py-1.5 rounded text-xl shadow-xs">Z</div>
+                <div>
+                    <span class="block text-lg font-bold tracking-wider text-neutral-900 leading-tight">ZENITH.</span>
+                    <span class="block text-[10px] tracking-widest text-neutral-500 font-bold uppercase">CONCRETE & PAVING</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu Links -->
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-neutral-600">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#products" class="hover:text-blue-600 transition">Products</a>
+                <a href="#calculator" class="hover:text-blue-600 transition">Calculator</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+
+            <!-- CTA & Phone Component -->
+            <div class="hidden md:flex items-center gap-6">
+                <a href="tel:+2347062022875" class="flex items-center gap-2 text-sm font-bold text-neutral-700 hover:text-blue-600 transition">
+                    <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    +2347062022875
+                </a>
+                <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-md font-bold text-sm transition shadow-sm">
+                    Request a Quote &rarr;
+                </a>
+            </div>
+
+            <!-- Hamburger Button Component -->
+            <button id="menu-btn" class="md:hidden text-neutral-700 p-2 focus:outline-none" aria-label="Toggle Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Slider Overlay Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-neutral-200 px-4 pt-2 pb-6 space-y-3">
+            <a href="#about" class="block py-2 font-semibold text-neutral-700 hover:text-blue-600">About</a>
+            <a href="#products" class="block py-2 font-semibold text-neutral-700 hover:text-blue-600">Products</a>
+            <a href="#calculator" class="block py-2 font-semibold text-neutral-700 hover:text-blue-600">Calculator</a>
+            <a href="#contact" class="block py-2 font-semibold text-neutral-700 hover:text-blue-600">Contact</a>
+            <div class="pt-4 border-t border-neutral-100 flex flex-col gap-4">
+                <a href="tel:+2347062022875" class="flex items-center gap-2 font-bold text-neutral-700">+2347062022875</a>
+                <a href="#contact" class="bg-blue-600 text-center text-white py-2.5 rounded font-bold text-sm">Request a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Layout -->
+    <header class="relative bg-gradient-to-br from-neutral-900 via-neutral-950 to-neutral-900 py-24 lg:py-32 overflow-hidden border-b border-neutral-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="inline-flex items-center gap-2 bg-neutral-800 border border-neutral-700 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider text-neutral-300 mb-6">
+                <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+                High Compressive Strength · Since Day One
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white max-w-4xl leading-tight">
+                High Compressive Concrete <br>
+                <span class="text-blue-500">Paver Stones</span> & Precast Solutions
+            </h1>
+            
+            <p class="mt-6 text-base sm:text-lg text-neutral-400 max-w-2xl leading-relaxed">
+                Zenith Concrete & Paving Stones Ltd manufactures premium, high-strength concrete products for residential, commercial and civil engineering works across Lagos and beyond.
+            </p>
+
+            <div class="mt-10 flex flex-wrap gap-4">
+                <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3.5 rounded-md font-bold transition shadow-md">
+                    Request a Quote &rarr;
+                </a>
+                <a href="#products" class="border border-neutral-700 hover:border-neutral-600 text-white px-8 py-3.5 rounded-md font-bold transition bg-neutral-900/50">
+                    Explore Our Products
+                </a>
+            </div>
+
+            <!-- Stats Metadata Metrics Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 pt-12 border-t border-neutral-800">
+                <div class="p-6 bg-neutral-900/60 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
+                    <div class="text-3xl font-black text-white">40+ MPa</div>
+                    <div class="text-xs font-bold text-neutral-400 uppercase tracking-wider mt-1">Compressive Strength</div>
+                </div>
+                <div class="p-6 bg-neutral-900/60 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
+                    <div class="text-3xl font-black text-white">15+</div>
+                    <div class="text-xs font-bold text-neutral-400 uppercase tracking-wider mt-1">Paver Formats</div>
+                </div>
+                <div class="p-6 bg-neutral-900/60 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
+                    <div class="text-3xl font-black text-white">24/7</div>
+                    <div class="text-xs font-bold text-neutral-400 uppercase tracking-wider mt-1">Ready-Mix Supply</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Endless Infinite Horizontal Moving Marquee Text -->
+    <div class="bg-blue-600 text-white font-bold text-xs tracking-widest uppercase py-4 overflow-hidden whitespace-nowrap border-y border-blue-700 select-none flex">
+        <div class="animate-marquee gap-8 pr-8">
+            <span>Interlocking Pavers ◆</span><span>Road Kerbs ◆</span><span>Drainage Channels ◆</span><span>Concrete Lintels ◆</span><span>Fencing Posts ◆</span><span>Ready-Mix Concrete ◆</span><span>Large Format Slabs ◆</span><span>Cobblestone Setts ◆</span>
+        </div>
+        <div class="animate-marquee gap-8 pr-8" aria-hidden="true">
+            <span>Interlocking Pavers ◆</span><span>Road Kerbs ◆</span><span>Drainage Channels ◆</span><span>Concrete Lintels ◆</span><span>Fencing Posts ◆</span><span>Ready-Mix Concrete ◆</span><span>Large Format Slabs ◆</span><span>Cobblestone Setts ◆</span>
+        </div>
+    </div>
+
+    <!-- About Section Content Component -->
+    <section id="about" class="py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-neutral-200">
+        <div class="lg:col-span-7 space-y-6">
+            <span class="text-xs font-bold tracking-widest text-blue-600 uppercase block">About Zenith</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-neutral-900 tracking-tight leading-tight">
+                Engineered concrete, built to outlast the load.
+            </h2>
+            <p class="text-neutral-600 leading-relaxed">
+                We manufacture premium, high-strength concrete products for residential, commercial and civil engineering works. From precision interlocking pavers to reinforced precast units and fresh ready-mix, every batch is quality-controlled for durability under real-world loads.
+            </p>
+            
+            <ul class="space-y-3.5 text-neutral-700 font-medium">
+                <li class="flex items-center gap-3">
+                    <span class="bg-blue-50 text-blue-600 rounded-full p-0.5 text-xs font-bold w-5 h-5 flex items-center justify-center border border-blue-200">&check;</span>
+                    High compressive strength across every product line
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="bg-blue-50 text-blue-600 rounded-full p-0.5 text-xs font-bold w-5 h-5 flex items-center justify-center border border-blue-200">&check;</span>
+                    Custom sizes for kerbs and precast units
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="bg-blue-50 text-blue-600 rounded-full p-0.5 text-xs font-bold w-5 h-5 flex items-center justify-center border border-blue-200">&check;</span>
+                    Reliable ready-mix delivery for large civil projects
+                </li>
+            </ul>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 text-sm text-neutral-600">
+                <div class="p-4 bg-white border border-neutral-200 rounded-xl shadow-2xs">
+                    <span class="font-bold text-neutral-900 block mb-1">Yard Address</span>
+                    339 Lagos–Badagry Expy, Oluti, Lagos 102102
+                </div>
+                <div class="p-4 bg-white border border-neutral-200 rounded-xl shadow-2xs">
+                    <span class="font-bold text-neutral-900 block mb-1">Contact Phone</span>
+                    +2347062022875
+                </div>
+                <div class="p-4 bg-white border border-neutral-200 rounded-xl shadow-2xs">
+                    <span class="font-bold text-neutral-900 block mb-1">Operating Hours</span>
+                    8am - 5:30pm Mon - Fri
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-12 gap-4 relative">
+            <div class="col-span-12 bg-neutral-300 h-64 sm:h-72 rounded-xl overflow-hidden shadow-sm relative border border-neutral-200 bg-[url('https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-neutral-950/20"></div>
+                <div class="absolute bottom-4 left-4 text-xs font-bold text-white bg-neutral-900/70 backdrop-blur-xs px-3 py-1.5 rounded">Manufacturing Yard</div>
+            </div>
+            <div class="col-span-8 -mt-16 ml-6 bg-neutral-400 h-44 rounded-xl overflow-hidden shadow-lg border-4 border-white relative z-10 bg-[url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-neutral-950/10"></div>
+                <div class="absolute bottom-3 left-3 text-[10px] font-bold text-neutral-900 bg-white/90 px-2 py-1 rounded">Modern Paving</div>
+            </div>
+            <div class="col-span-4 self-end bg-blue-600 text-white font-black text-center text-xs py-3 rounded-lg shadow-md tracking-wider uppercase z-10 transform rotate-3">
+                100% Quality Tested
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Portfolio Area Container Panel with Tabs -->
+    <section id="products" class="py-20 lg:py-24 bg-white border-b border-neutral-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-widest text-blue-600 uppercase block mb-2">Product Portfolio</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-neutral-900 tracking-tight">One supplier, every concrete need.</h2>
+                <p class="text-neutral-500 mt-3 text-sm sm:text-base">Filter across our completely separated concrete production streams.</p>
+                
+                <!-- Expanded Interactive Navigation Filter Tabs -->
+                <div class="flex flex-wrap justify-center gap-2 mt-8 bg-neutral-100 p-1.5 rounded-lg max-w-xl mx-auto border border-neutral-200">
+                    <button onclick="switchTab('pavers')" id="btn-pavers" class="tab-btn px-4 py-2 rounded-md text-xs font-bold bg-white text-blue-600 shadow-xs transition">Paver Stones</button>
+                    <button onclick="switchTab('precast')" id="btn-precast" class="tab-btn px-4 py-2 rounded-md text-xs font-bold text-neutral-600 hover:text-neutral-900 transition">Precast Reinforced</button>
+                    <button onclick="switchTab('kerbs')" id="btn-kerbs" class="tab-btn px-4 py-2 rounded-md text-xs font-bold text-neutral-600 hover:text-neutral-900 transition">Road Kerbs</button>
+                    <button onclick="switchTab('readymix')" id="btn-readymix" class="tab-btn px-4 py-2 rounded-md text-xs font-bold text-neutral-600 hover:text-neutral-900 transition">Ready-Mix</button>
+                </div>
+            </div>
+
+            <!-- Global Layout Container: 3-Second Automatic Sliding Banner Carousel (Left) + Clickable Detailed Spec Directory Cards (Right) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                
+                <!-- Left: Interactive Slide Animation Showroom Display Panel -->
+                <div class="lg:col-span-5 flex flex-col justify-between bg-neutral-950 p-6 rounded-2xl shadow-sm border border-neutral-800 text-white relative overflow-hidden min-h-[420px]">
+                    <div id="slideshow-bg" class="absolute inset-0 bg-cover bg-center opacity-40 transition-all duration-700 scale-105"></div>
+                    <div class="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-950/50 to-transparent z-0"></div>
+                    
+                    <div class="relative z-10">
+                        <span class="text-[10px] font-bold tracking-widest text-blue-400 uppercase bg-blue-950/60 px-2.5 py-1 rounded border border-blue-900/50 inline-block mb-3">Live Showroom Showcase</span>
+                        <h4 id="slideshow-title" class="text-xl font-black tracking-tight">Loading Gallery...</h4>
+                        <p id="slideshow-desc" class="text-xs text-neutral-400 mt-1 max-w-sm">Every product variant is engineered under controlled conditions.</p>
+                    </div>
+
+                    <!-- Main Image Actionable Frame Triggering Lightbox Views -->
+                    <div onclick="openFullscreenShowroom()" class="relative z-10 w-full h-56 bg-neutral-900/80 rounded-xl overflow-hidden border border-neutral-700/60 cursor-zoom-in group my-4 flex items-center justify-center">
+                        <img id="slideshow-img" src="" alt="Showroom Slider Image" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-neutral-950/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition text-xs font-bold tracking-wider uppercase gap-2">
+                            <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"></path></svg> Expand Fullscreen
+                        </div>
+                    </div>
+
+                    <!-- Slide Progress Indication Toggles -->
+                    <div class="relative z-10 flex items-center justify-between border-t border-neutral-800 pt-3 text-[11px] text-neutral-400">
+                        <span>Slides auto-advance every 3s</span>
+                        <div class="flex gap-1.5" id="slider-dots-indicator"></div>
+                    </div>
+                </div>
+
+                <!-- Right: Categorized Interactive Info Directory Sheets Triggering Rich Slide Overlays -->
+                <div class="lg:col-span-7">
+                    
+                    <!-- TAB CONTENT VIEWPORT 1: PAVERS SECTION SHEET -->
+                    <div id="tab-content-pavers" class="tab-view space-y-4">
+                        <div class="p-4 bg-neutral-50 hover:bg-neutral-100/80 rounded-xl border border-neutral-200 shadow-2xs transition cursor-pointer group" onclick="openSpecModal('Rectangular Pavers')">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-sm font-black text-neutral-900 flex items-center gap-2"><span class="w-2 h-2 bg-blue-600 rounded-full"></span> Rectangular Pavers (Holland & Brick Format)</h3>
+                                <span class="text-[11px] text-blue-600 font-bold group-hover:underline">More Info &rarr;</span>
+                            </div>
+                            <p class="text-xs text-neutral-600 leading-relaxed">High density block dimensions available in 100&times;200mm, 150&times;300mm, and 200&times;400mm designed for pedestrian corridors up to heavy access patio settings.</p>
+                        </div>
+                        <div class="p-4 bg-neutral-50 hover:bg-neutral-100/80 rounded-xl border border-neutral-200 shadow-2xs transition cursor-pointer group" onclick="openSpecModal('Square Pavers')">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-sm font-black text-neutral-900 flex items-center gap-2"><span class="w-2 h-2 bg-blue-600 rounded-full"></span> Square Pavers & Slabs</h3>
+                                <span class="text-[11px] text-blue-600 font-bold group-hover:underline">More Info &rarr;</span>
+                            </div>
+                            <p class="text-xs text-neutral-600 leading-relaxed">Geometric modular units spanning from fine 100&times;100mm border cobbles up to heavy, large-scale 900&times;600mm structural outdoor patio slabs.</p>
+                        </div>
+                        <div class="p-4 bg-neutral-50 hover:bg-neutral-100/80 rounded-xl border border-neutral-200 shadow-2xs transition cursor-pointer group" onclick="openSpecModal('Interlocking Pavers')">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-sm font-black text-neutral-900 flex items-center gap-2"><span class="w-2 h-2 bg-blue-600 rounded-full"></span> High-Load Interlocking Shapes</h3>
+                                <span class="text-[11px] text-blue-600 font-bold group-hover:underline">More Info &rarr;</span>
+                            </div>
+                            <p class="text-xs text-neutral-600 leading-relaxed">Zig-Zag templates and deep-binding Dumbbell / I-Shapes engineered to fit tightly together, distributing rotational torque under logistics freight transit.</p>
+                        </div>
+                        <div class="p-4 bg-neutral-50 hover:bg-neutral-100/80 rounded-xl border border-neutral-200 shadow-2xs transition cursor-pointer group" onclick="openSpecModal('Cobblestones')">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-sm font-black text-neutral-900 flex items-center gap-2"><span class="w-2 h-2 bg-blue-600 rounded-full"></span> Thick Cobblestones (Setts)</h3>
+                                <span class="text-[11px] text-blue-600 font-bold group-hover:underline">More Info &rarr;</span>
+                            </div>
+                            <p class="text-xs text-neutral-600 leading-relaxed">Authentic rugged profiles offering timeless structural integrity for classic rustic architectural schemes and antique private courtyards.</p>
+                        </div>
+                    </div>
+
+                    <!-- TAB CONTENT VIEWPORT 2: REINFORCED PRECAST CIVIL CONCRETE -->
+                    <div id="tab-content-precast" class="tab-view hidden space-y-4">
+                        <div class="p-6 bg-neutral-50 hover:bg-neutral-100/80 rounded-xl border border-neutral-200 shadow-2xs transition cursor-pointer group" onclick="openSpecModal('Precast Structural Units')">
+                            <div class="flex justify-between items-center mb-3">
+                                <h3 class="text-base font-black text-neutral-900 flex items-center gap-2"><span class="text-blue-600">■</span> Drainage & Infrastructure Channels</h3>
+                                <span class="text-xs text-blue-600 font-bold group-hover:underline">View Specs &rarr;</span>
+                            </div>
+                            <p class="text-xs text-neutral-600 leading-relaxed mb-2">Heavy rebar reinforced precast drains, structural lintels, security fencing posts and water handling layouts manufactured under monitored vibration matrices.</p>
+                        </div>
+                    </div>
+
+                    <!-- TAB CONTENT VIEWPORT 3: STANDALONE SEPARATED ROAD KERBS -->
+                    <div id="tab-content-kerbs" class="tab-view hidden space-y-4">
+                        <div class="p-6 bg-neutral-50 hover:bg-neutral-100/80 rounded-xl border border-neutral-200 shadow-2xs transition cursor-pointer group" onclick="openSpecModal('Road Kerbs Profile')">
+                            <div class="flex justify-between items-center mb-3">
+                                <h3 class="text-base font-black text-neutral-900 flex items-center gap-2"><span class="text-blue-600">■</span> Standard & Heavy-Duty Road Kerbs</h3>
+                                <span class="text-xs text-blue-600 font-bold group-hover:underline">View Specs &rarr;</span>
+                            </div>
+                            <p class="text-xs text-neutral-600 leading-relaxed mb-2">Municipal road boundaries, central island partitions, and customized high-impact kerbs tailored for commercial transit ways.</p>
+                        </div>
+                    </div>
+
+                    <!-- TAB CONTENT VIEWPORT 4: INDUSTRIAL READY-MIX FLUID CONCRETE -->
+                    <div id="tab-content-readymix" class="tab-view hidden space-y-4">
+                        <div class="p-6 bg-neutral-50 hover:bg-neutral-100/80 rounded-xl border border-neutral-200 shadow-2xs transition cursor-pointer group" onclick="openSpecModal('Fresh Ready Mix')">
+                            <div class="flex justify-between items-center mb-3">
+                                <h3 class="text-base font-black text-neutral-900 flex items-center gap-2"><span class="text-blue-600">■</span> Automated Fresh Ready-Mix Deliveries</h3>
+                                <span class="text-xs text-blue-600 font-bold group-hover:underline">View Specs &rarr;</span>
+                            </div>
+                            <p class="text-xs text-neutral-600 leading-relaxed mb-2">Computer-batched ready mix formulation mixed directly to precise architectural designs and transported swiftly to construction sites across Lagos.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Estimation Calculator Tools Container -->
+    <section id="calculator" class="py-20 lg:py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-neutral-900 text-white p-8 sm:p-12 rounded-2xl shadow-xl border border-neutral-800">
+            <span class="text-xs font-bold tracking-widest text-blue-500 uppercase block mb-2">Project Tool</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">Concrete Volume Calculator</h2>
+            <p class="text-neutral-400 text-sm mt-2">
+                Enter your dimensions in metres to instantly estimate the concrete volume you need. <br>
+                Formula: <span class="text-neutral-300 font-mono">Volume = Length &times; Width &times; Thickness</span>.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8">
+                <div>
+                    <label class="block text-xs font-bold text-neutral-400 uppercase tracking-wider mb-2">Length (m)</label>
+                    <input type="number" id="calc-length" step="0.01" min="0" value="0.00" class="w-full bg-neutral-950 border border-neutral-800 rounded-md py-3 px-4 text-white focus:outline-none focus:border-blue-500 transition font-mono text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-neutral-400 uppercase tracking-wider mb-2">Width (m)</label>
+                    <input type="number" id="calc-width" step="0.01" min="0" value="0.00" class="w-full bg-neutral-950 border border-neutral-800 rounded-md py-3 px-4 text-white focus:outline-none focus:border-blue-500 transition font-mono text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-neutral-400 uppercase tracking-wider mb-2">Thickness (m)</label>
+                    <input type="number" id="calc-thickness" step="0.01" min="0" value="0.00" class="w-full bg-neutral-950 border border-neutral-800 rounded-md py-3 px-4 text-white focus:outline-none focus:border-blue-500 transition font-mono text-sm">
+                </div>
+            </div>
+
+            <div class="mt-8 pt-8 border-t border-neutral-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+                <div>
+                    <span class="text-xs text-neutral-400 uppercase tracking-widest block">Required Volume</span>
+                    <span class="text-4xl font-black text-blue-500 font-mono" id="calc-result">0.00</span> <span class="text-lg text-neutral-300 font-bold font-mono">m³</span>
+                </div>
+                <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3.5 rounded-md text-sm font-bold transition inline-block text-center shadow-md">
+                    Share Estimate &rarr;
+                </a>
+            </div>
+            <p class="text-neutral-500 text-[11px] mt-4 italic">
+                * Estimate only. Add allowance for structural wastage and sub-base grading variances as advised by engineering staff.
+            </p>
+        </div>
+    </section>
+
+    <!-- Communication Contact / RFQ Submission Form Container -->
+    <section id="contact" class="py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+        <div class="lg:col-span-5 space-y-6">
+            <span class="text-xs font-bold tracking-widest text-blue-600 uppercase block">Get in Touch</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-neutral-900 tracking-tight">Request a quote for your project.</h2>
+            <p class="text-neutral-600 leading-relaxed text-sm">
+                Tell us what you're building and our commercial engineering desk will compile explicit pricing scales and logistics timelines.
+            </p>
+
+            <div class="space-y-4 pt-4 border-t border-neutral-200 text-sm">
+                <div class="flex items-start gap-4">
+                    <span class="text-blue-600 font-bold shrink-0 w-16 uppercase text-xs tracking-wider mt-0.5">Address</span>
+                    <span class="text-neutral-700 font-medium">339 Lagos–Badagry Expy, Road, Oluti, Lagos 102102, Lagos</span>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="text-blue-600 font-bold shrink-0 w-16 uppercase text-xs tracking-wider mt-0.5">Phone</span>
+                    <span class="text-neutral-700 font-medium">+2347062022875</span>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="text-blue-600 font-bold shrink-0 w-16 uppercase text-xs tracking-wider mt-0.5">Email</span>
+                    <span class="text-neutral-700 font-medium hover:text-blue-600 transition"><a href="mailto:sales@zenithconcrete.com">sales@zenithconcrete.com</a></span>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="text-blue-600 font-bold shrink-0 w-16 uppercase text-xs tracking-wider mt-0.5">Hours</span>
+                    <span class="text-neutral-700 font-medium">Monday – Friday, 8:00am – 5:30pm</span>
+                </div>
+            </div>
+        </div>
+
+        <form id="contact-form" class="lg:col-span-7 bg-white p-6 sm:p-10 rounded-xl border border-neutral-200 shadow-sm space-y-5" onsubmit="return sendQuoteToWhatsApp();">
+            <div>
+                <label class="block text-xs font-bold text-neutral-700 uppercase tracking-wider mb-2">Name *</label>
+                <input id="contact-name" type="text" required placeholder="Your full name" class="w-full bg-neutral-50 border border-neutral-200 rounded-md py-3 px-4 text-neutral-900 focus:outline-none focus:border-blue-500 focus:bg-white transition text-sm font-medium">
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                    <label class="block text-xs font-bold text-neutral-700 uppercase tracking-wider mb-2">Phone *</label>
+                    <input id="contact-phone" type="tel" required placeholder="+2347062022875" class="w-full bg-neutral-50 border border-neutral-200 rounded-md py-3 px-4 text-neutral-900 focus:outline-none focus:border-blue-500 focus:bg-white transition text-sm font-medium">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-neutral-700 uppercase tracking-wider mb-2">Email *</label>
+                    <input id="contact-email" type="email" required placeholder="you@email.com" class="w-full bg-neutral-50 border border-neutral-200 rounded-md py-3 px-4 text-neutral-900 focus:outline-none focus:border-blue-500 focus:bg-white transition text-sm font-medium">
+                </div>
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-neutral-700 uppercase tracking-wider mb-2">Product Interest</label>
+                <select id="contact-product" class="w-full bg-neutral-50 border border-neutral-200 rounded-md py-3 px-4 text-neutral-700 focus:outline-none focus:border-blue-500 focus:bg-white transition text-sm font-medium">
+                    <option selected>Paver Stones</option>
+                    <option>Precast Reinforced Concrete</option>
+                    <option>Road Kerbs</option>
+                    <option>Ready-Mix Concrete</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-neutral-700 uppercase tracking-wider mb-2">Message</label>
+                <textarea id="contact-message" rows="4" placeholder="Tell us about your structural patterns, dimensions and destination location." class="w-full bg-neutral-50 border border-neutral-200 rounded-md py-3 px-4 text-neutral-900 focus:outline-none focus:border-blue-500 focus:bg-white transition text-sm font-medium"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3.5 rounded-md text-sm transition shadow-xs">
+                Submit Request &rarr;
+            </button>
+        </form>
+    </section>
+
+    <!-- Structural Layout Footer Panel -->
+    <footer class="bg-neutral-950 border-t border-neutral-800 text-neutral-400 text-xs py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-8">
+            <div class="md:col-span-5 space-y-3">
+                <div class="flex items-center gap-2">
+                    <div class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-sm">Z</div>
+                    <span class="text-neutral-200 font-bold tracking-wider uppercase">ZENITH CONCRETE & PAVING</span>
+                </div>
+                <p class="leading-relaxed max-w-sm">
+                    Manufacturers of high compressive concrete paver stones, separated heavy road kerbs, precast reinforced elements, and ready-mix solutions across civil installations.
+                </p>
+            </div>
+            
+            <div class="md:col-span-3">
+                <h4 class="text-neutral-200 font-bold uppercase tracking-wider mb-3">Products</h4>
+                <ul class="space-y-2">
+                    <li><a href="#products" class="hover:text-blue-500 transition">Paver Stones</a></li>
+                    <li><a href="#products" class="hover:text-blue-500 transition">Precast Reinforced</a></li>
+                    <li><a href="#products" class="hover:text-blue-500 transition">Road Kerbs</a></li>
+                    <li><a href="#products" class="hover:text-blue-500 transition">Ready-Mix Concrete</a></li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-4 space-y-1 text-neutral-400">
+                <h4 class="text-neutral-200 font-bold uppercase tracking-wider mb-3">Contact Desk</h4>
+                <p>339 Lagos–Badagry Expy, Oluti, Lagos 102102</p>
+                <p>+2347062022875</p>
+                <p class="text-neutral-500">Mon – Fri, 8:00am – 5:30pm</p>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left border-t border-neutral-900 mt-8 pt-8 text-neutral-600 flex flex-col md:flex-row justify-between gap-4">
+            <div>&copy; 2026 Zenith Concrete & Paving Stones Ltd. All rights reserved.</div>
+            <div class="tracking-wide">High Compressive Matrix · Production Certified</div>
+        </div>
+    </footer>
+
+
+    <!-- ========================================================================= -->
+    <!-- OVERLAY 1: FULLSCREEN SHOWROOM LIGHTBOX COMPONENT (ARROW KEYS OPERATED) -->
+    <!-- ========================================================================= -->
+    <div id="lightbox-overlay" class="hidden fixed inset-0 z-50 bg-neutral-950/95 flex flex-col items-center justify-center p-4 select-none animate-fade-in">
+        <!-- Close Control Trigger -->
+        <button onclick="closeLightboxShowroom()" class="absolute top-6 right-6 text-white/70 hover:text-white bg-neutral-950 p-3 rounded-full border border-neutral-800 transition focus:outline-none" title="Press Escape to Exit">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+
+        <!-- Previous Toggle Action Button -->
+        <button onclick="prevShowroomSlide()" class="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 text-white/70 hover:text-white bg-neutral-900 p-4 rounded-full border border-neutral-800 transition focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+
+        <!-- Main Display Media Frame Layout -->
+        <div class="max-w-4xl w-full flex flex-col items-center">
+            <img id="lightbox-img" src="" alt="Expanded View" class="max-h-[75vh] w-auto object-contain rounded-lg shadow-2xl border border-neutral-800">
+            <h3 id="lightbox-title" class="text-white font-black text-xl mt-6 tracking-tight text-center">Loading title...</h3>
+            <p id="lightbox-counter" class="text-xs text-neutral-500 font-mono mt-1">Image 1 of 4</p>
+        </div>
+
+        <!-- Next Toggle Action Button -->
+        <button onclick="nextShowroomSlide()" class="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 text-white/70 hover:text-white bg-neutral-900 p-4 rounded-full border border-neutral-800 transition focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+
+        <!-- Dynamic Hotkey Information Footer Hint -->
+        <div class="absolute bottom-6 text-neutral-500 text-[11px] font-medium tracking-wide">
+            Tip: Navigate via <kbd class="bg-neutral-900 px-1.5 py-0.5 rounded border border-neutral-800 text-neutral-400 font-mono">←</kbd> and <kbd class="bg-neutral-900 px-1.5 py-0.5 rounded border border-neutral-800 text-neutral-400 font-mono">→</kbd> keys on your device, or press <kbd class="bg-neutral-900 px-1.5 py-0.5 rounded border border-neutral-800 text-neutral-400 font-mono">ESC</kbd> to leave.
+        </div>
+    </div>
+
+
+    <!-- ========================================================================= -->
+    <!-- OVERLAY 2: RIGHT-SIDE CLICK DETAIL INFO SPEC MODAL FRAME (ESC/X CLOSABLE) -->
+    <!-- ========================================================================= -->
+    <div id="spec-modal" class="hidden fixed inset-0 z-50 bg-neutral-950/80 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white max-w-xl w-full rounded-2xl shadow-2xl border border-neutral-200 overflow-hidden flex flex-col relative animate-slide-up">
+            
+            <!-- Modal Banner Header Image Frame -->
+            <div class="w-full h-44 bg-neutral-100 relative bg-cover bg-center" id="modal-hero-bg">
+                <div class="absolute inset-0 bg-linear-to-t from-white via-neutral-950/20 to-transparent"></div>
+                <button onclick="closeSpecModal()" class="absolute top-4 right-4 bg-neutral-950/60 hover:bg-neutral-950 text-white p-2 rounded-full transition focus:outline-none">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <!-- Modal Deep Information Dynamic Structure Padding -->
+            <div class="p-6 sm:p-8 space-y-4">
+                <div class="inline-block text-[10px] bg-blue-50 text-blue-600 font-bold tracking-widest uppercase px-2 py-0.5 rounded border border-blue-200">Engineering Dossier</div>
+                <h3 id="modal-title" class="text-2xl font-black text-neutral-900 tracking-tight">Product Specification</h3>
+                
+                <div id="modal-body-text" class="text-xs text-neutral-600 leading-relaxed space-y-3">
+                    <!-- Loaded dynamically via JavaScript mapping array matrix -->
+                </div>
+
+                <div class="pt-6 border-t border-neutral-100 flex items-center justify-between">
+                    <span class="text-[11px] text-neutral-400 font-mono">Press ESC or click outside to dismiss</span>
+                    <button onclick="closeSpecModal()" class="bg-neutral-900 hover:bg-neutral-800 text-white font-bold px-5 py-2 rounded text-xs transition">
+                        Close Portfolio Window
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ========================================================================= -->
+    <!-- INTERACTIVE ENGINE COMPILER MODULE LOGIC -->
+    <!-- ========================================================================= -->
+    <script>
+        // DATA MODEL: Showroom Media & Category Mapping Arrays Matrix
+        const showroomData = [
+            { id: 0, title: "Interlocking Zig-Zag Pavers", desc: "100×200mm high-torque dense honeycomb modules.", img: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=700&q=80" },
+            { id: 1, title: "Holland Rectangular Layouts", desc: "Standard 100×200mm residential & light walkway brick styles.", img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80" },
+            { id: 2, title: "Heavy Duty Municipal Road Kerbs", desc: "Engineered highway verges built for perimeter safety barriers.", img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=700&q=80" },
+            { id: 3, title: "Structural Ready-Mix Automated Delivery", desc: "High compressive fluid concrete batched flawlessly to target MPa.", img: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=700&q=80" }
+        ];
+
+        const specDatabase = {
+            "Rectangular Pavers": `
+                <p><strong>Available Standard Formats:</strong> 100&times;200mm (Holland format), 150&times;300mm (Large Brick style), and 200&times;400mm (Modern Patio layout variant).</p>
+                <p><strong>Compressive Yield Scale:</strong> Tested above 40 MPa to ensure complete immunity to ground freezing cycles or high surface friction environments.</p>
+                <p><strong>Primary Operations:</strong> Perfect for driveways, pedestrian promenades, shopping malls and pool safety environments.</p>
+            `,
+            "Square Pavers": `
+                <p><strong>Dimension Inventory Grid:</strong> 100&times;100mm border tiles, 200&times;200mm architectural grids, 300&times;300mm garden styles, up to massive 900&times;600mm structural outdoor slabs.</p>
+                <p><strong>UX Geometric Principle:</strong> Large structural formats visually maximize localized field space, creating premium clean profiles across restrictive layouts.</p>
+                <p><strong>Color Choices:</strong> Charcoal deep gray, industrial neutral white, and customized earthy ochre profiles.</p>
+            `,
+            "Interlocking Pavers": `
+                <p><strong>Shape Matrix:</strong> Zig-Zag Double-T units (100&times;200mm standard) and high shift Dumbbell I-Shapes (220&times;160mm).</p>
+                <p><strong>Mechanical Principle:</strong> The physical template locks together structurally on 4 distinct axis paths, neutralizing lateral slide friction caused by heavy cargo semi-truck deceleration patterns.</p>
+                <p><strong>Target Deployment:</strong> Freight hubs, terminal seaports, public logistics parking lots, and heavy container holding fields.</p>
+            `,
+            "Cobblestones": `
+                <p><strong>Available Sizes:</strong> 100&times;100mm and 100&times;200mm ultra thick block formats.</p>
+                <p><strong>Design Aesthetic:</strong> Provides an organic natural stone textured look with the structural guarantees of heavily dense processed concrete.</p>
+                <p><strong>Best Applications:</strong> High-end custom hotel pathways, rustic residential courtyards, and legacy historical restorations.</p>
+            `,
+            "Precast Structural Units": `
+                <p><strong>Engineering Range:</strong> High dimension drainage channels, deep water U-Drains, reinforced structural load window lintels, and pre-tensioned secure perimeter fencing posts.</p>
+                <p><strong>Structural Quality:</strong> Cast around internal high-tensile steel reinforcing bars, guaranteeing maximum protection against sheer forces.</p>
+            `,
+            "Road Kerbs Profile": `
+                <p><strong>Sizing Matrix:</strong> Heavy-duty, high-impact vertical profiles and standard beveled perimeter formats built to custom municipal requirements.</p>
+                <p><strong>Operational Purpose:</strong> Formulated explicitly to safely handle traffic path delineation and protect roadside structures from multi-ton vehicle impact force.</p>
+            `,
+            "Fresh Ready Mix": `
+                <p><strong>System Parameters:</strong> Automated computer controls manage mixing components precisely to ensure a flawless chemical slurry design.</p>
+                <p><strong>Structural Yield:</strong> Scalable options from C20 up to custom high-strength C50 matrices, delivered fresh across Lagos infrastructure projects via agile transit mixer fleets.</p>
+            `
+        };
+
+        // RUNTIME STATE VARIABLES
+        let currentShowroomIndex = 0;
+        let showroomTimerInterval = null;
+
+        // ELEMENT INSTANCES
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        const slidesBg = document.getElementById('slideshow-bg');
+        const slidesImg = document.getElementById('slideshow-img');
+        const slidesTitle = document.getElementById('slideshow-title');
+        const slidesDesc = document.getElementById('slideshow-desc');
+        const slidesDots = document.getElementById('slider-dots-indicator');
+
+        const lbOverlay = document.getElementById('lightbox-overlay');
+        const lbImg = document.getElementById('lightbox-img');
+        const lbTitle = document.getElementById('lightbox-title');
+        const lbCounter = document.getElementById('lightbox-counter');
+
+        const specModal = document.getElementById('spec-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalBody = document.getElementById('modal-body-text');
+        const modalHeroBg = document.getElementById('modal-hero-bg');
+
+        // CORE 1: RESPONSIVE NAV HAMBURGER TRIGGER DRAWER
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            } else {
+                menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+            }
+        });
+        document.querySelectorAll('#mobile-menu a').forEach(lnk => {
+            lnk.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // CORE 2: SEPARATED PORTFOLIO TABS ENGINE
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-view').forEach(view => view.classList.add('hidden'));
+            document.getElementById('tab-content-' + tabId).classList.remove('hidden');
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-white', 'text-blue-600', 'shadow-xs');
+                btn.classList.add('text-neutral-600');
+            });
+            const targetedBtn = document.getElementById('btn-' + tabId);
+            targetedBtn.classList.add('bg-white', 'text-blue-600', 'shadow-xs');
+            targetedBtn.classList.remove('text-neutral-600');
+        }
+
+        // CORE 3: SYNCHRONIZED 3-SECOND SHOWROOM AUTOMATIC SLIDESHOW ENGINE
+        function initShowroomCarousel() {
+            // Build indicator control dots dynamically
+            slidesDots.innerHTML = "";
+            showroomData.forEach((_, index) => {
+                const dotElement = document.createElement('span');
+                dotElement.className = `w-1.5 h-1.5 rounded-full transition-all duration-300 ${index === currentShowroomIndex ? 'bg-blue-500 w-3' : 'bg-neutral-700'}`;
+                slidesDots.appendChild(dotElement);
+            });
+
+            const currentSlide = showroomData[currentShowroomIndex];
+            slidesImg.src = currentSlide.img;
+            slidesBg.style.backgroundImage = `url('${currentSlide.img}')`;
+            slidesTitle.textContent = currentSlide.title;
+            slidesDesc.textContent = currentSlide.desc;
+        }
+
+        function advanceShowroomSlide() {
+            currentShowroomIndex = (currentShowroomIndex + 1) % showroomData.length;
+            initShowroomCarousel();
+        }
+
+        function startShowroomTimer() {
+            clearInterval(showroomTimerInterval);
+            showroomTimerInterval = setInterval(advanceShowroomSlide, 3000);
+        }
+
+        // CORE 4: ARROW KEY DRIVEN FULLSCREEN SHOWROOM LIGHTBOX ENGINE
+        function openFullscreenShowroom() {
+            clearInterval(showroomTimerInterval); // Freeze auto-slide while expanding view
+            updateLightboxDisplay();
+            lbOverlay.classList.remove('hidden');
+        }
+
+        function closeLightboxShowroom() {
+            lbOverlay.classList.add('hidden');
+            startShowroomTimer(); // Resume automatic sliding cycles safely
+        }
+
+        function nextShowroomSlide() {
+            currentShowroomIndex = (currentShowroomIndex + 1) % showroomData.length;
+            updateLightboxDisplay();
+            initShowroomCarousel();
+        }
+
+        function prevShowroomSlide() {
+            currentShowroomIndex = (currentShowroomIndex - 1 + showroomData.length) % showroomData.length;
+            updateLightboxDisplay();
+            initShowroomCarousel();
+        }
+
+        function updateLightboxDisplay() {
+            const currentItem = showroomData[currentShowroomIndex];
+            lbImg.src = currentItem.img;
+            lbTitle.textContent = currentItem.title;
+            lbCounter.textContent = `Product Variant ${currentShowroomIndex + 1} of ${showroomData.length}`;
+        }
+
+        // Keyboard Controls Handler
+        window.addEventListener('keydown', (e) => {
+            if (!lbOverlay.classList.contains('hidden')) {
+                if (e.key === 'ArrowRight') nextShowroomSlide();
+                if (e.key === 'ArrowLeft') prevShowroomSlide();
+                if (e.key === 'Escape') closeLightboxShowroom();
+            }
+            if (!specModal.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeSpecModal();
+            }
+        });
+
+        // CORE 5: RIGHT-SIDE CLICK SPEC DETAIL MODAL MANAGEMENT
+        function openSpecModal(productKey) {
+            const dynamicBodyContent = specDatabase[productKey] || `<p>Deep blueprint schematics are being indexed by our engineering floor.</p>`;
+            modalTitle.textContent = productKey;
+            modalBody.innerHTML = dynamicBodyContent;
+            
+            // Map corresponding visual imagery context dynamically based on product title selection 
+            let assignedHeroBg = "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=600&q=80";
+            if(productKey.includes("Precast")) assignedHeroBg = "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=80";
+            if(productKey.includes("Mix")) assignedHeroBg = "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=600&q=80";
+            modalHeroBg.style.backgroundImage = `url('${assignedHeroBg}')`;
+
+            specModal.classList.remove('hidden');
+        }
+
+        function closeSpecModal() {
+            specModal.classList.add('hidden');
+        }
+
+        // Dismiss Modal when clicking outside the core containment cards
+        specModal.addEventListener('click', (e) => {
+            if (e.target === specModal) closeSpecModal();
+        });
+
+        // CORE 6: LIVE CONCRETE VOLUME CALCULATOR LOGIC ENGINE (V = L * W * T)
+        const lengthInput = document.getElementById('calc-length');
+        const widthInput = document.getElementById('calc-width');
+        const thicknessInput = document.getElementById('calc-thickness');
+        const resultOutput = document.getElementById('calc-result');
+
+        function calculateProjectVolume() {
+            const length = parseFloat(lengthInput.value) || 0;
+            const width = parseFloat(widthInput.value) || 0;
+            const thickness = parseFloat(thicknessInput.value) || 0;
+            
+            const volumeResult = length * width * thickness;
+            resultOutput.textContent = volumeResult.toFixed(2);
+        }
+
+        lengthInput.addEventListener('input', calculateProjectVolume);
+        widthInput.addEventListener('input', calculateProjectVolume);
+        thicknessInput.addEventListener('input', calculateProjectVolume);
+
+        function sendQuoteToWhatsApp() {
+            const name = document.getElementById('contact-name').value.trim();
+            const phone = document.getElementById('contact-phone').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const product = document.getElementById('contact-product').value;
+            const message = document.getElementById('contact-message').value.trim();
+
+            const whatsappNumber = '2347062022875';
+            const text = `Hello Zenith Concrete, I would like a quote. Name: ${name}. Phone: ${phone}. Email: ${email}. Product: ${product}. Message: ${message}`;
+            const encodedText = encodeURIComponent(text);
+            const url = `https://wa.me/${whatsappNumber}?text=${encodedText}`;
+
+            window.open(url, '_blank');
+            return false;
+        }
+
+        // INITIALIZE ENGINES ON LOAD
+        initShowroomCarousel();
+        startShowroomTimer();
+        switchTab('pavers');
+    </script>
+</body>
+</html>
