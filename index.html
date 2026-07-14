@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -87,20 +87,20 @@
         </div>
     </nav>
 
-    <!-- Hero Section Layout -->
-    <header class="relative bg-gradient-to-br from-neutral-900 via-neutral-950 to-neutral-900 py-24 lg:py-32 overflow-hidden border-b border-neutral-800">
+    <!-- Hero Section Layout (With Integrated Custom Background Image & Text-Protecting Overlay) -->
+    <header class="relative bg-neutral-950 py-24 lg:py-32 overflow-hidden border-b border-neutral-800 bg-cover bg-center" style="background-image: linear-gradient(to right, rgba(10, 10, 10, 0.95) 30%, rgba(10, 10, 10, 0.7) 70%, rgba(10, 10, 10, 0.5) 100%), url('https://www.nairaland.com/attachments/9164355_8006569img20180629wa0038jpeg91900f301bc3407a0ae2f2937794969b_jpegf5230e44c3712a17de956b54fee2150d');">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="inline-flex items-center gap-2 bg-neutral-800 border border-neutral-700 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider text-neutral-300 mb-6">
+            <div class="inline-flex items-center gap-2 bg-neutral-900/80 backdrop-blur-xs border border-neutral-700 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider text-neutral-300 mb-6">
                 <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
                 High Compressive Strength · Since Day One
             </div>
             
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white max-w-4xl leading-tight">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white max-w-4xl leading-tight drop-shadow-sm">
                 High Compressive Concrete <br>
                 <span class="text-blue-500">Paver Stones</span> & Precast Solutions
             </h1>
             
-            <p class="mt-6 text-base sm:text-lg text-neutral-400 max-w-2xl leading-relaxed">
+            <p class="mt-6 text-base sm:text-lg text-neutral-300 max-w-2xl leading-relaxed drop-shadow-xs">
                 Zenith Concrete & Paving Stones Ltd manufactures premium, high-strength concrete products for residential, commercial and civil engineering works across Lagos and beyond.
             </p>
 
@@ -108,22 +108,22 @@
                 <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3.5 rounded-md font-bold transition shadow-md">
                     Request a Quote &rarr;
                 </a>
-                <a href="#products" class="border border-neutral-700 hover:border-neutral-600 text-white px-8 py-3.5 rounded-md font-bold transition bg-neutral-900/50">
+                <a href="#products" class="border border-neutral-700 hover:border-neutral-600 text-white px-8 py-3.5 rounded-md font-bold transition bg-neutral-900/50 backdrop-blur-xs">
                     Explore Our Products
                 </a>
             </div>
 
             <!-- Stats Metadata Metrics Row -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 pt-12 border-t border-neutral-800">
-                <div class="p-6 bg-neutral-900/60 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
+                <div class="p-6 bg-neutral-900/80 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
                     <div class="text-3xl font-black text-white">40+ MPa</div>
                     <div class="text-xs font-bold text-neutral-400 uppercase tracking-wider mt-1">Compressive Strength</div>
                 </div>
-                <div class="p-6 bg-neutral-900/60 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
+                <div class="p-6 bg-neutral-900/80 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
                     <div class="text-3xl font-black text-white">15+</div>
                     <div class="text-xs font-bold text-neutral-400 uppercase tracking-wider mt-1">Paver Formats</div>
                 </div>
-                <div class="p-6 bg-neutral-900/60 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
+                <div class="p-6 bg-neutral-900/80 backdrop-blur-xs rounded-xl border border-neutral-800 shadow-xs">
                     <div class="text-3xl font-black text-white">24/7</div>
                     <div class="text-xs font-bold text-neutral-400 uppercase tracking-wider mt-1">Ready-Mix Supply</div>
                 </div>
@@ -642,6 +642,7 @@
             slidesDesc.textContent = currentSlide.desc;
         }
 
+        // Advance slideshow
         function advanceShowroomSlide() {
             currentShowroomIndex = (currentShowroomIndex + 1) % showroomData.length;
             initShowroomCarousel();
